@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌸</title>
+    <!-- Подключаем пиксельный шрифт -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <!-- Подключаем наш файл стилей -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="minecraft-card">
+        <!-- Пиксельное сердце -->
+        <svg class="pixel-heart" viewBox="0 0 11 10" shape-rendering="crispEdges">
+            <path fill="#4a1525" d="M2 0h2v1h1v1h1V1h1V0h2v1h1v1h1v3h-1v2H9v1H8v1H7v1H4V9H3V8H2V7H1V5H0V2h1V1h1V0z"/>
+            <path fill="#ff1744" d="M2 1h2v1h1v1h1V2h1V1h2v1h1v3H9v2H8v1H7v1H4V8H3V7H2V5H1V2h1V1z"/>
+            <path fill="#ff8a80" d="M2 2h1v2H2V2zm1-1h1v1H3V1z"/>
+        </svg>
+
+        <h1>С ДНЕМ РОЖДЕНИЯ, МАМА!</h1>
+        
+        <p>
+             Посвящается лучшей, красивой, сильной женщине🌸
+        </p>
+
+        <button class="mc-btn" onclick="spawnHearts(event)">НАЖМИ СЮДА ✨</button>
+
+        <div class="secret-msg" id="secret">
+            Спасибо, что ты есть в моей жизни, я благодарна тебе за то, что ты всегда делала для меня. 
+            Да, я не была идеальной для тебя, где то не слушалась, где то делала что то не так и понимаю что скорее всего материла меня за это)))
+            но зато ты все равно оставалась терпеливой со мной и любила. Однажды на урок Балжан задала задание написать эссе, на тему
+            что делает этот мир лучше и я написала про тебя, поэтому ты тот человек, на которого я хочу равняться. Всегда было и будет сложно говорить об этом, но хочу чтоб ты знала,
+            что я тебя люблю, мама🌸
+            
+        </div>
+    </div>
+
+    <script>
+        function spawnHearts(event) {
+            document.getElementById('secret').style.display = 'block';
+
+            const icons = ['💖', '🌸', '✨', '💗', '💎'];
+            for (let i = 0; i < 15; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                particle.innerText = icons[Math.floor(Math.random() * icons.length)];
+                
+                const randomX = (Math.random() - 0.5) * 250;
+                const randomY = (Math.random() - 0.5) * 100;
+                
+                particle.style.left = (event.clientX + randomX) + 'px';
+                particle.style.top = (event.clientY + randomY) + 'px';
+                
+                document.body.appendChild(particle);
+
+                setTimeout(() => {
+                    particle.remove();
+                }, 1500);
+            }
+        }
+    </script>
+
+</body>
+</html>
