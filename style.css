@@ -43,8 +43,8 @@ body {
 
 /* Пиксельное сердечко в SVG */
 .pixel-heart {
-    width: 70px;
-    height: 70px;
+    width: 60px;
+    height: 60px;
     margin-bottom: 20px;
     animation: bounce 1.5s infinite ease-in-out;
 }
@@ -100,7 +100,7 @@ p {
     background-color: #ffcdd2;
     border: 4px dashed #d81b60;
     color: #880e4f;
-    font-size: 12px;
+    font-size: 10px;
     line-height: 1.7;
     display: none;
 }
