@@ -19,9 +19,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100vh;
+    min-height: 100dvh;
     padding: 20px;
-    overflow: hidden;
     user-select: none;
 }
 
@@ -123,4 +122,6 @@ p {
         opacity: 0;
         transform: translateY(-180px) scale(1.4);
     }
+@media
+    max-width: 480px
 }
